@@ -1,4 +1,12 @@
-# Active Directory Home Lab (Windows Server 2022)
+<div align="center">
+
+  <img src="images/ad-lab-banner.png" width="100%" alt="Active Directory Home Lab Pixel Art Banner">
+
+  <p>
+    <strong>Windows Server 2022 | Identity & Access Management | Network Security</strong>
+  </p>
+
+</div>
 
 A hands-on enterprise Active Directory lab built to simulate real-world identity and access management, core network services (DNS & DHCP), endpoint domain joining, security auditing, and Group Policy (GPO) hardening.
 
@@ -14,6 +22,8 @@ A hands-on enterprise Active Directory lab built to simulate real-world identity
 | :--- | :--- | :--- | :--- | :--- |
 | **`DC01`** | Windows Server 2022 Standard | Domain Controller, AD DS, DNS, DHCP | `192.168.122.30` (Static) | 2 vCPU, 4 GB RAM, 60 GB Disk |
 | **`pc01`** | Windows 10 Pro (22H2) | Domain-Joined Client / Endpoint | `192.168.122.35` – `.70` (DHCP) | 2 vCPU, 4 GB RAM |
+
+![Active Directory Lab Architecture](images/ad-lab-architecture.png)
 
 ---
 
